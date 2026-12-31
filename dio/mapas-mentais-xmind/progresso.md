@@ -1,1 +1,1 @@
-Module 1 - 3rd group of exercises
+Module 2 - 2nd group of exercises
